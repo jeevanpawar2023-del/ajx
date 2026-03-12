@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dynamic Web Page</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+font-family: Arial;
+background-color:#f2f2f2;
+text-align:center;
+}
+
+.container{
+width:400px;
+margin:auto;
+margin-top:60px;
+background:white;
+padding:20px;
+border:2px solid black;
+border-radius:8px;
+}
+
+button{
+padding:10px 20px;
+margin-top:10px;
+}
+
+#content{
+margin-top:15px;
+font-size:18px;
+color:blue;
+}
+
+</style>
+
+<script>
+
+function updateContent(){
+
+document.getElementById("content").innerHTML =
+"<h3>Dynamic Content Updated!</h3>" +
+"JavaScript DOM allows us to change the content of a webpage dynamically.<br>" +
+"This text appeared after clicking the button.";
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Dynamic Webpage Example</h2>
+
+<p>Click the button to update the content.</p>
+
+<button onclick="updateContent()">Click Here</button>
+
+<div id="content"></div>
+
+</div>
+
+</body>
+</html>
